@@ -23,9 +23,25 @@ email: adithyanarayan101@gmail.com
 description: >- # this means to ignore newlines until "baseurl:"
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "" # the base hostname & protocol for your site, e.g. http://example.com
+author: Adithya Narayan Chandrasekaran
 github_username:  adithyanarayan101
 show_excerpts: false
-# Build settings
+
+# Order of links in the top nav
+header_pages:
+  - research.html
+  - blog.markdown
+  - cv.markdown
+
+# Profile links shown on the home page. Replace the "#" placeholders.
+links:
+  - label: Email
+    url: "mailto:adithyanarayan101@gmail.com"
+  - label: CV
+    url: "/cv/"  
+  - label: Linkedin
+    url: "https://www.linkedin.com/in/adithyanarayanchandrasekaran/"    
+  # Build settings
 theme: minima
 plugins:
   - jekyll-feed

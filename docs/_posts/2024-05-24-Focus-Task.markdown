@@ -1,10 +1,11 @@
 ---
-layout: default
+layout: post
 title:  "Detect & Reach"
+description: A browser-based change-detection task with a challenging motor report.
 date:   2024-05-24 11:56:33 +0530
 categories: Neuroscience
+hidden: true   # not listed on the Blog page; linked from Adi-Lab
 ---
-# Detect & Reach
 
 Here's a browser-based implementation of a change detection task with a challenging motor report using [JSPsych](https://www.jspsych.org/). We designed this task to study how reward and difficulty impact perceptual decision making and motor control. 
 

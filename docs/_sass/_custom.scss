@@ -1,0 +1,386 @@
+// Site-specific styles layered on top of minima.
+
+$rule-color:   #e6e2da;
+$surface:      #ffffff;
+$brand-tint:   rgba($brand-color, 0.08);
+$radius:       8px;
+
+// ---------- Typography ----------
+h1, h2, h3, h4,
+.site-title,
+.page-heading,
+.post-title {
+  font-family: $serif-font-family;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.post-title, .page-heading { @include relative-font-size(2.1); }
+
+a { text-underline-offset: 0.18em; }
+a:hover { text-decoration: underline; }
+
+.page-lede {
+  font-size: 1.1em;
+  color: $grey-color-dark;
+  margin-bottom: $spacing-unit * 1.2;
+}
+
+.section-heading,
+.post-content .section-heading {
+  @include relative-font-size(1.35);
+  margin-top: $spacing-unit * 1.4;
+  padding-bottom: 6px;
+  border-bottom: 1px solid $rule-color;
+}
+
+.placeholder {
+  color: $grey-color;
+  font-style: italic;
+}
+
+// ---------- Header & footer ----------
+.site-header {
+  border-top: 4px solid $brand-color;
+  border-bottom: 1px solid $rule-color;
+  background: $background-color;
+}
+
+.site-title {
+  @include relative-font-size(1.35);
+  &, &:visited { color: $text-color; }
+}
+
+.site-nav .page-link {
+  color: $grey-color-dark;
+  &:hover { color: $brand-color; text-decoration: none; }
+}
+
+.site-footer {
+  border-top: 1px solid $rule-color;
+  padding: $spacing-unit * 0.8 0;
+  font-size: $small-font-size;
+  color: $grey-color;
+}
+
+.footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px 20px;
+}
+
+.footer-links {
+  list-style: none;
+  margin: 0;
+  display: flex;
+  gap: 16px;
+  a { color: $grey-color; }
+  a:hover { color: $brand-color; }
+}
+
+// ---------- Home ----------
+.intro {
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: flex-start;
+  gap: $spacing-unit;
+
+  h2 {
+    @include relative-font-size(1.9);
+    margin-top: 0;
+  }
+
+  @include media-query($on-palm) {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+.intro-photo {
+  width: 190px;
+  flex: 0 0 auto;
+  border-radius: $radius;
+}
+
+.intro-text { flex: 1 1 auto; }
+
+.profile-links {
+  list-style: none;
+  margin: 0 0 $spacing-unit;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+
+  a {
+    display: inline-block;
+    padding: 4px 12px;
+    border: 1px solid $rule-color;
+    border-radius: 999px;
+    font-size: $small-font-size;
+    background: $surface;
+    &:hover { border-color: $brand-color; text-decoration: none; }
+  }
+}
+
+.news-list {
+  list-style: none;
+  margin: 0;
+
+  // Scroll inside a fixed-height box; fade the bottom edge as a "more below" hint.
+  max-height: 22em;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding-right: 8px;
+  padding-bottom: 1.5em;
+  -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - 2.5em), transparent);
+          mask-image: linear-gradient(to bottom, #000 calc(100% - 2.5em), transparent);
+  scrollbar-width: thin;
+  scrollbar-color: $rule-color transparent;
+
+  li {
+    display: grid;
+    grid-template-columns: 6.5em 1fr;
+    gap: 12px;
+    padding: 10px 0;
+    border-bottom: 1px solid $rule-color;
+    &:last-child { border-bottom: 0; }
+
+    @include media-query($on-palm) {
+      grid-template-columns: 1fr;
+      gap: 2px;
+    }
+  }
+}
+
+.news-date {
+  color: $grey-color;
+  font-size: $small-font-size;
+  font-variant-numeric: tabular-nums;
+  padding-top: 2px;
+  white-space: nowrap;
+}
+
+// ---------- Buttons & tags ----------
+.btn-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 10px 0 0;
+}
+
+.btn {
+  display: inline-block;
+  padding: 3px 12px;
+  border: 1px solid $brand-color;
+  border-radius: 6px;
+  font-size: $small-font-size;
+  color: $brand-color;
+  background: transparent;
+  &:visited { color: $brand-color; }
+  &:hover { background: $brand-tint; text-decoration: none; }
+}
+
+.btn-primary {
+  background: $brand-color;
+  &, &:visited { color: #fff; }
+  &:hover { background: darken($brand-color, 6%); }
+}
+
+.tag-row { margin: 6px 0 0; display: flex; flex-wrap: wrap; gap: 6px; }
+
+.tag {
+  font-size: 0.75em;
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: $brand-tint;
+  color: $brand-color;
+}
+
+// ---------- Research ----------
+.pub {
+  display: flex;
+  gap: $spacing-unit * 0.7;
+  padding: $spacing-unit * 0.7 0;
+  border-bottom: 1px solid $rule-color;
+  &:last-child { border-bottom: 0; }
+
+  @include media-query($on-palm) { flex-direction: column; }
+}
+
+.pub-thumb {
+  width: 160px;
+  flex: 0 0 auto;
+  align-self: flex-start;
+  border-radius: 6px;
+  border: 1px solid $rule-color;
+  background: $surface;
+}
+
+.pub-body { flex: 1 1 auto; min-width: 0; }
+
+.pub-title,
+.post-content .pub-title {
+  @include relative-font-size(1.1);
+  line-height: 1.35;
+  margin: 0 0 4px;
+  a, a:visited { color: $text-color; }
+  a:hover { color: $brand-color; }
+}
+
+.pub-authors { margin: 0; font-size: 0.95em; }
+
+.pub-venue {
+  margin: 2px 0 0;
+  color: $grey-color;
+  font-style: italic;
+  font-size: 0.95em;
+}
+
+.pub-note { font-style: normal; font-size: 0.9em; }
+
+details {
+  margin-top: 10px;
+
+  summary {
+    cursor: pointer;
+    color: $brand-color;
+    font-size: $small-font-size;
+  }
+
+  p {
+    margin: 8px 0 0;
+    font-size: 0.95em;
+    color: $grey-color-dark;
+  }
+}
+
+// ---------- Projects ----------
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: $spacing-unit * 0.8;
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid $rule-color;
+  border-radius: $radius;
+  background: $surface;
+  overflow: hidden;
+}
+
+.project-thumb {
+  display: block;
+  background: #f2f0eb;
+  border-bottom: 1px solid $rule-color;
+
+  img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: contain;
+    padding: 10px;
+    box-sizing: border-box;
+  }
+}
+
+.project-body {
+  padding: 14px 16px 16px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+
+  .btn-row { margin-top: auto; padding-top: 12px; }
+}
+
+.project-title,
+.post-content .project-title {
+  @include relative-font-size(1.1);
+  line-height: 1.3;
+  margin: 0 0 6px;
+}
+
+.project-blurb {
+  margin: 0;
+  font-size: 0.92em;
+  color: $grey-color-dark;
+}
+
+// ---------- Writing ----------
+.post-list > li {
+  padding-bottom: $spacing-unit * 0.6;
+  border-bottom: 1px solid $rule-color;
+  &:last-child { border-bottom: 0; }
+}
+
+.post-link {
+  @include relative-font-size(1.3);
+  font-family: $serif-font-family;
+}
+
+.post-description {
+  margin: 0;
+  color: $grey-color-dark;
+}
+
+.post-back {
+  margin-top: $spacing-unit * 1.5;
+  font-size: $small-font-size;
+}
+
+.post-content img,
+.post-content video {
+  max-width: 100%;
+  height: auto;
+}
+
+// ---------- Small screens ----------
+@include media-query($on-palm) {
+  .site-title {
+    @include relative-font-size(1.05);
+    max-width: calc(100% - 56px);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .intro-photo { width: 140px; }
+}
+
+// ---------- Blog: adi-lab callout ----------
+.lab-callout {
+  display: block;
+  padding: 18px 20px;
+  margin-bottom: $spacing-unit;
+  border: 1px solid $rule-color;
+  border-left: 4px solid $brand-color;
+  border-radius: $radius;
+  background: $surface;
+  color: $text-color;
+  &:visited { color: $text-color; }
+  &:hover { text-decoration: none; border-color: $brand-color; background: $brand-tint; }
+}
+
+.lab-callout-kicker {
+  display: block;
+  font-size: 0.75em;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: $brand-color;
+}
+
+.lab-callout-title {
+  display: block;
+  font-family: $serif-font-family;
+  font-weight: 600;
+  @include relative-font-size(1.25);
+  margin: 2px 0 4px;
+}
+
+.lab-callout-text {
+  display: block;
+  font-size: 0.95em;
+  color: $grey-color-dark;
+}

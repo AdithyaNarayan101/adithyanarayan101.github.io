@@ -1,0 +1,19 @@
+---
+layout: page
+title: Research
+permalink: /research/
+---
+<p class="page-lede">
+  
+  
+</p>
+
+<h2 class="section-heading">In Preparation</h2>
+{%- for p in site.data.publications.ongoing -%}
+  {% include pub.html p=p %}
+{%- endfor -%}
+
+<h2 class="section-heading">Publications</h2>
+{%- for p in site.data.publications.papers -%}
+  {% include pub.html p=p %}
+{%- endfor -%}

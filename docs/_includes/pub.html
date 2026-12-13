@@ -1,0 +1,27 @@
+{%- assign p = include.p -%}
+{%- capture me -%}<strong>{{ site.author }}</strong>{%- endcapture -%}
+<article class="pub{% if p.image %} has-thumb{% endif %}">
+  {%- if p.image -%}
+  <img class="pub-thumb" src="{{ p.image | relative_url }}" alt="" loading="lazy">
+  {%- endif -%}
+  <div class="pub-body">
+    <h3 class="pub-title">
+      {%- if p.url -%}<a href="{{ p.url }}" target="_blank" rel="noopener">{{ p.title }}</a>{%- else -%}{{ p.title }}{%- endif -%}
+    </h3>
+    <p class="pub-authors">{{ p.authors | replace: site.author, me }}</p>
+    <p class="pub-venue">{{ p.venue }}{% if p.note %} <span class="pub-note">{{ p.note }}</span>{% endif %}</p>
+    {%- if p.links -%}
+    <p class="btn-row">
+      {%- for l in p.links -%}
+      <a class="btn" href="{{ l.url }}" target="_blank" rel="noopener">{{ l.label }}</a>
+      {%- endfor -%}
+    </p>
+    {%- endif -%}
+    {%- if p.abstract -%}
+    <details class="pub-abstract">
+      <summary>Abstract</summary>
+      <p>{{ p.abstract }}</p>
+    </details>
+    {%- endif -%}
+  </div>
+</article>

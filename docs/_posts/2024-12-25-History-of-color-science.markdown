@@ -1,6 +1,9 @@
-
-
-
+---
+# Standalone HTML page with its own styles/scripts, so it keeps the bare default layout.
+layout: default
+title: "Color Science: Predicting Biology from Behavior"
+description: All physicists are simply future neuroscientists
+---
 <html lang="en">
 <head>
     <meta charset="UTF-8">

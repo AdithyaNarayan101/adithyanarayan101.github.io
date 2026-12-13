@@ -1,0 +1,40 @@
+# Adi-Lab cards, newest first. `demo` = live interactive version, `writeup` = blog post.
+
+
+- title: S.U.S
+  blurb: Studying theory of mind using a new social deduction game called A Gentle Mole
+  image: /assets/adi_lab/agentllemole.png
+  demo: https://adithyanarayan101.github.io/agentllemole/
+  tags: 
+
+- title: Bards v Rabbits
+  blurb: Three games about a rabbit, a gardener, and a probability distribution. 
+  image: /assets/adi_lab/probability.png
+  demo: https://adithyanarayan101.github.io/probability/
+  tags: 
+
+- title: Imagined Objects
+  blurb: Is two too many for the mind to take? 
+  image: /assets/adi_lab/imagine-objects.png
+  demo: https://adithyanarayan101.github.io/imagine-objects/
+  tags: 
+
+- title: "Timepass: Ready-Set-Go"
+  blurb: A replication of Jazayeri & Shadlen's (2010) interval-timing task. 
+  image: /assets/rsg_figures/my_rsg_scatter.png
+  demo: https://adithyanarayan101.github.io/time/rsg_standard
+  writeup: /neuroscience/2025/08/08/Timepass.html
+  tags: 
+
+- title: Tes
+  blurb: 
+  image: /assets/adi_lab/tes.png
+  demo: https://adithyanarayan101.github.io/tes/
+  tags: 
+
+- title: Detect & Reach
+  blurb: 
+  image: /assets/focus_task_figs/focus.png
+  demo: https://adithyanarayan101.github.io/jsFocus
+  writeup: /neuroscience/2024/05/24/Focus-Task.html
+  tags: 

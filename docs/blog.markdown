@@ -1,11 +1,12 @@
 ---
-# Feel free to add content and custom Front Matter to this file.
-# To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
-
 layout: home
-title: 'Blog'
+title: Blog
 permalink: /blog/
-list_title: ' '
 ---
+<a class="lab-callout" href="{{ "/adi-lab/" | relative_url }}">
+  <span class="lab-callout-kicker">Adi-Lab</span>
+  <span class="lab-callout-title">Games &amp; tasks you can try in your browser &rarr;</span>
+  <span class="lab-callout-text">Using games to study cognition</span>
+</a>
 
-
+<h2 class="section-heading">Posts</h2>

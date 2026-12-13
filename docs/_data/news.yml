@@ -1,0 +1,36 @@
+# Home page "Updates" list. Newest first. `text` supports markdown links.
+# Wrap text in single quotes (it may contain colons).
+# TODO: double-check these dates (taken from the old commented-out list).
+
+- date: Nov 2026
+  text: 'Our review paper on "extra-motor" signals in motor cortex has been acepted for publication in the computational neuroscience issue of Current Opinion in Neurobiology 2026. <br> "The more-than-motor cortex" A. N. Chandrasekaran, A. Batista, M. Smith, S. Chase, B. Yu, E. Oby. '
+
+- date: Nov 2026
+  text: 'Gave a talk at SFN 2026 on "Decomposing behavioral variability into sensory and motor components" as part of an excellent nanosymposium on [Executive Control of Perception, Action, and Decision-Making](https://www.abstractsonline.com/pp8/#!/21503/session/742)' 
+
+- date: Oct 2026
+  text: 'Our work on the neural basis for why we sometimes "choke under pressure" in a sensorimotor task is now on biorxiv! <br> [Eyes on the prize: a neural basis of perceptual choking under pressure](https://www.biorxiv.org/content/10.64898/2026.09.30.755534v1). M. McDonnell, A. N. Chandrasekaran, C. Ki, A. Smoulder, H. Miyata, B. Yu, A. Batista, M. Smith, S. Chase'
+
+- date: July 2026
+  text: 'Attended the [Marine Biological Laboratory Methods in Computational Neuroscience](https://www.mbl.edu/education/advanced-research-training-courses/course-offerings/methods-computational-neuroscience/course-faculty-and-lecturers) 2026 summer course organized by Stefano Fusi and Roozbeh Kiani'
+
+- date: May 2026
+  text: 'Gave a lecture on information encoding at the wonderful [ACNEI 2026 computational neuroscience online summer school](https://lnkd.in/p/gnHcX59j)'
+
+- date: June 2026
+  text: 'Had the pleasure of TA-ing at the Advanced Neural Data Analysis and Neuroinformatics ([ANDA-NI](https://andani.info/)) course 2026 for the section on Dimensionality Reduction Techniques' 
+
+- date: Oct 2025
+  text: 'Gave a talk at the Population Doctrine in Neuroscience Workshop (Center for Philosophy of Science, University of Pittsburgh) on "Transformations from memory to action in prefrontal and motor cortex."'
+
+- date: Jun 2025
+  text: 'Developed and conducted a [neuroscience outreach session](https://www.instagram.com/p/DP_y0cnE0zA/) for the amazing students at the Alt School.'
+
+- date: Jul 2024
+  text: 'Attended the [CSHL Computational Neuroscience: Vision course](https://meetings.cshl.edu/alumni.aspx?course=C-VISI) organized by Jonathan Pillow, Emily Cooper, and John Serences.'
+
+- date: Mar 2024
+  text: 'Presented a poster at Cosyne 2024 on the effects of reward and difficulty on sensorimotor behavior and motor cortical activity.'
+
+- date: Feb 2024
+  text: 'Our work on the neural correlates of distinct aspects of attention in V4 was published in Science Advances. <br> [Dissociable components of attention exhibit distinct neuronal signatures in primate visual cortex](https://www.science.org/doi/10.1126/sciadv.adi0645). A. N. Chandrasekaran, A. Vermani, P. Gupta, N. Steinmetz, T. Moore, D. Sridharan'

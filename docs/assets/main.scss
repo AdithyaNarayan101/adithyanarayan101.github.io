@@ -2,4 +2,18 @@
 # Only the main Sass file needs front matter (the dashes are enough)
 ---
 
+// Theme overrides: these replace minima's !default values.
+$base-font-family:  -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+$serif-font-family: "Source Serif 4", Georgia, "Times New Roman", serif;
+$base-font-size:    17px;
+$base-line-height:  1.6;
+
+$text-color:        #1f1d1a;
+$background-color:  #fbfaf7;
+$brand-color:       #1d6a72;
+$grey-color:        #76716a;
+
+$content-width:     760px;
+
 @import "minima";
+@import "custom";

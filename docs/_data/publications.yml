@@ -1,0 +1,91 @@
+# Research page data. Your name (site.author) is bolded automatically.
+# Fields: title, url (optional), authors, venue, note, image, links [{label, url}], abstract
+
+papers:
+
+  - title: The more-than-motor cortex (in press)
+    url: 
+    authors: Adithya Narayan Chandrasekaran, Matthew Smith, Aaron Batista, Steven Chase, Byron Yu, Emily Oby
+    venue: Current Opinion in Neurobiology (Special issue in Computational Neuroscience) 2026
+    image: /assets/conb.png
+    links:
+      - label: Paper
+        url: https://www.science.org/doi/10.1126/sciadv.adi0645
+      # - label: PDF
+      #   url: "#"   # TODO
+    abstract: >-
+      Motor cortex’s primary function is to prepare and execute movements. Beyond movement-related signals, substantial evidence has demonstrated the existence of neural activity in motor cortex related to sensory inputs, internal states, and learning. We discuss how these extra-motor signals are organized to enable context-dependent interaction with movement-related signals. These studies expand our understanding of the role of motor cortex in integrating extra-motor signals with preparatory and movement signals to drive context-dependent adjustments to behavior. 
+
+  - title: Eyes on the prize -  a neural basis of perceptual choking under pressure
+    url: 
+    authors: Megan McDonnell, Adithya Narayan Chandrasekaran, Chris Ki, Byron Yu, Aaron Batista, Matthew Smith, Steven Chase
+    venue: biorxiv 
+    image: /assets/choking.png
+    links:
+      - label: Paper
+        url: https://www.biorxiv.org/content/10.64898/2026.09.30.755534v1
+    abstract: >-
+      Even professional athletes sometimes fail to perform when it matters most. This phenomenon, known as choking under pressure, has been observed in a variety of motor and cognitive tasks. Can inordinately large rewards influence even sensory processing, and if so, what might be its neural basis? To probe this, we studied rhesus monkeys performing a challenging color change detection task and recorded from populations of neurons in visual area V4. We found that monkeys underperformed when offered rare “jackpot” rewards and uncovered associated detrimental alterations in V4 population activity. These findings were consistent with misallocated spatial attention, providing a potential neural basis for perceptual choking under pressure.
+
+  - title: Dissociable components of attention exhibit distinct neuronal signatures in primate visual cortex
+    url: https://www.science.org/doi/10.1126/sciadv.adi0645
+    authors: Adithya Narayan Chandrasekaran<sup>*</sup>, Ayesha Vermani<sup>*</sup>, Priyanka Gupta, Nicholas Steinmetz, Tirin Moore, Devarajan Sridharan
+    venue: Science Advances, 2024
+    note: "* equal contribution"
+    image: /assets/sciadv_madc.png
+    links:
+      - label: Paper
+        url: https://www.science.org/doi/10.1126/sciadv.adi0645
+      # - label: PDF
+      #   url: "#"   # TODO
+    abstract: >-
+      Attention can be deployed in multiple forms and facilitates behavior by influencing perceptual sensitivity and choice bias.
+      Attention is also associated with a myriad of changes in sensory neural activity. Yet, the relationship between the behavioral
+      components of attention and the accompanying changes in neural activity remains largely unresolved. We examined this relationship
+      by quantifying sensitivity and bias in monkeys performing a task that dissociated eye movement responses from the focus of covert
+      attention. Unexpectedly, bias, not sensitivity, increased at the focus of covert attention, whereas sensitivity increased at the
+      location of planned eye movements. Furthermore, neuronal activity within visual area V4 varied robustly with bias, but not
+      sensitivity, at the focus of covert attention. In contrast, correlated variability between neuronal pairs was lowest at the
+      location of planned eye movements, and varied with sensitivity, but not bias. Thus, dissociable behavioral components of attention
+      exhibit distinct neuronal signatures within the visual cortex.
+
+  - title: Memory of relative magnitude judgements informs absolute identification
+    url: https://iccm-conference.neocities.org/2019/proceedings/papers/ICCM2019_paper_5.pdf
+    authors: Adithya Narayan Chandrasekaran, Narayanan Srinivasan, Nisheeth Srivastava
+    venue: Proceedings of the International Conference on Cognitive Modelling, 2019
+    links:
+      - label: PDF
+        url: https://iccm-conference.neocities.org/2019/proceedings/papers/ICCM2019_paper_5.pdf
+    abstract: >-
+      We characterize difficulties with both absolute and relative accounts of magnitude representation in the absolute identification
+      paradigm and present a resolution for these difficulties. We postulate that people store neither long-term internal referents for
+      stimuli nor operate simply using binary comparisons of size between successive stimuli. Rather, they obtain probabilistic judgments
+      of size differences between successive stimuli and encode these for future use, within the course of identification trials. We set
+      up a Bayesian ideal observer model for the absolute identification task using this memory-based representation of magnitude and
+      propose a memory-sampling algorithm for solving it. Simulations suggest that this model captures complex human behavior patterns in
+      absolute identification. Specifically, it reproduces empirically documented crossover effects, practice effects, effects from the
+      use of overlapping stimuli and stimuli with uneven spacing.
+
+ongoing:
+  # - title: A control subspace for rule-based sequential working memory in prefrontal cortex
+  #   authors: Adithya Narayan Chandrasekaran, Elizabeth Lee, Megan McDonnell, Chris Ki, Jimmy Pulido Arias, Aaron Batista, Steve Chase<sup>*</sup>, Matthew Smith<sup>*</sup>, Saurabh Vyas<sup>*</sup>
+  #   venue: SfN 2025 (poster); Population Doctrine in Neuroscience Workshop 2025 (talk)
+  #   # links:
+  #   #   - label: Poster
+  #   #     url: "#"   # TODO
+  #   # abstract: >-
+  #   #   TODO: one-paragraph summary
+  - title: Transformation from memory to action in prefrontal and motor cortex
+    authors: Adithya Narayan Chandrasekaran, Megan McDonnell, Chris Ki,  Aaron Batista, Steve Chase<sup>*</sup>, Matthew Smith<sup>*</sup>
+    venue: SfN 2025 (poster); Population Doctrine in Neuroscience Workshop 2025 (talk)
+    # links:
+    #   - label: Poster
+    #     url: "#"   # TODO
+    # abstract: >-
+    #   TODO: one-paragraph summary
+
+  - title: Decomposing behavioral variability into perceptual, decisional, and motor components
+    authors: Adithya Narayan Chandrasekaran, Megan McDonnell, Chris Ki, Adam Smoulder, Byron Yu, Aaron Batista<sup>*</sup>,  Steve Chase<sup>*</sup>, Matthew Smith<sup>*</sup>
+    venue: Cosyne 2024; SfN 2024; SIMCO 2024; NHPGH Pittsburgh 2023; CMU Forum on Biomedical Engineering 2023 (best presentation award)
+    # abstract: >-
+    #   TODO: one-paragraph summary

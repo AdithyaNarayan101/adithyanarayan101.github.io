@@ -1,0 +1,31 @@
+---
+layout: page
+title: Adi-Lab
+permalink: /adi-lab/
+---
+<p class="page-lede">Using games to study cognition</p>
+
+<div class="project-grid">
+  {%- for pr in site.data.projects -%}
+  <article class="project-card">
+    {%- if pr.image -%}
+    <a class="project-thumb" href="{{ pr.demo | default: pr.writeup }}"><img src="{{ pr.image | relative_url }}" alt="" loading="lazy"></a>
+    {%- endif -%}
+    <div class="project-body">
+      <h3 class="project-title">{{ pr.title }}</h3>
+      <p class="project-blurb">{{ pr.blurb }}</p>
+      {%- comment -%} Tags hidden for now; delete this comment wrapper to show them again.
+      {%- if pr.tags -%}
+      <p class="tag-row">{% for t in pr.tags %}<span class="tag">{{ t }}</span>{% endfor %}</p>
+      {%- endif -%}
+      {%- endcomment -%}
+      <p class="btn-row">
+        {%- if pr.demo -%}<a class="btn btn-primary" href="{{ pr.demo }}">Try it</a>{%- endif -%}
+        {%- if pr.writeup and pr.writeup != pr.demo -%}<a class="btn" href="{{ pr.writeup | relative_url }}">Write-up</a>{%- endif -%}
+      </p>
+    </div>
+  </article>
+  {%- endfor -%}
+</div>
+
+<p class="post-back"><a href="{{ "/blog/" | relative_url }}">&larr; Back to the blog</a></p>

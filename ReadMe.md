@@ -6,6 +6,16 @@
     - Any md file here will appear as a page on the site
 - '_posts' contains posts 
 
+## Editing content (no HTML needed):
+
+- Home page updates: `docs/_data/news.yml` (newest first; wrap `text` in single quotes)
+- Papers & presentations: `docs/_data/publications.yml`
+- adi-lab cards (games/tasks, linked from the Blog page): `docs/_data/projects.yml`
+- Profile links (Scholar, CV, etc.): `links:` in `docs/_config.yml`
+- Nav order: `header_pages:` in `docs/_config.yml`
+- Styling: `docs/assets/main.scss` (colors/fonts) and `docs/_sass/_custom.scss` (components)
+- New posts: add `layout: post` and a one-line `description:` to the front matter
+
 ## Testing the site locally: 
 
 [See here for detailed instructions](https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/testing-your-github-pages-site-locally-with-jekyll)
