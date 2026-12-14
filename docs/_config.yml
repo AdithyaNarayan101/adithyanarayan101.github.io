@@ -25,6 +25,8 @@ baseurl: "" # the subpath of your site, e.g. /blog
 url: "" # the base hostname & protocol for your site, e.g. http://example.com
 author: Adithya Narayan Chandrasekaran
 github_username:  adithyanarayan101
+# Build in UTC, as GitHub Pages does, so post URLs (which contain the date) match locally and online
+timezone: UTC
 show_excerpts: false
 
 # Order of links in the top nav
