@@ -12,7 +12,7 @@ TLDR: Designed a (maybe novel?) social deduction game, called A Gentle Mole, to 
 
 As far back as I can remember, I’ve always loved social deduction games. Though I find it stressful to play, I enjoy watching a game of mafia (or werewolf) play out. There's imperfect information: the civilians don't know exactly what transpired at night. There's incomplete information: the mafia have different goals from the civilians, and the civilians don't know who they are. These simple conditions elicit fascinating behavior. The mafia must deceive without tipping the others off, and the civilians must play detective without getting themselves assassinated. The abilities required to play a game of mafia are the same that underlie much of our social cognition: coordinating with others, convincing them to do what you want, being wary of what others are trying to manipulate you into doing. In other words, lying, and being lied to.
 
-![](/assets/gentle_mole_figs/image_areyoubeingrealrightnow.png){: style="display:block; margin:0 auto; width:200px"}
+![](/assets/gentle_mole_figs/image_areyoubeingrealrightnow.png){: style="display:block; margin:0 auto; width:350px"}
 
 ## 2. Why not just study Mafia?
 
