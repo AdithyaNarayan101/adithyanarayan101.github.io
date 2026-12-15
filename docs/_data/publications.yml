@@ -10,7 +10,7 @@ papers:
     image: /assets/conb.png
     links:
       - label: Paper
-        url: https://www.science.org/doi/10.1126/sciadv.adi0645
+        url: 
       # - label: PDF
       #   url: "#"   # TODO
     abstract: >-
