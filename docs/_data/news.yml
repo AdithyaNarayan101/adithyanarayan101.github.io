@@ -2,6 +2,9 @@
 # Wrap text in single quotes (it may contain colons).
 # TODO: double-check these dates (taken from the old commented-out list).
 
+- date: Dec 2026
+  text: 'Our abstract on "A control subspace for rule-guided sequential working memory" has been accepted for Cosyne 2027!'
+
 - date: Nov 2026
   text: 'Our review paper on "extra-motor" signals in motor cortex has been acepted for publication in the computational neuroscience issue of Current Opinion in Neurobiology 2026. <br> "The more-than-motor cortex" A. N. Chandrasekaran, A. Batista, M. Smith, S. Chase, B. Yu, E. Oby. '
 
