@@ -22,7 +22,7 @@ The key aspects of mafia that I wanted to preserve were: hidden roles, hidden mo
 
 ## 3. A Gentle Mole: a 2-player social deduction game
 
-In A Gentle Mole (Double Agent), two players run a series of operations together. Each player is secretly assigned a role, either loyal agent or Mole. In each game, there may be one Mole, two Moles or no Moles, and neither player knows the other's role. Each round, both players secretly play support or sabotage (fail) on an operation.
+In A Gentle Mole, two players run a series of operations together. Each player is secretly assigned a role, either loyal agent or Mole. In each game, there may be one Mole, two Moles or no Moles, and neither player knows the other's role. Each round, both players secretly play support or sabotage (fail) on an operation.
 
 **Screen as Loyal Agent:**
 
@@ -76,9 +76,10 @@ Overall, I find these super preliminary results encouraging! I think this paradi
 
 ## 5. Future directions
 
-- **Extending this to a multi-player game: [Inside Job](https://adithyanarayan101.github.io/agentlemole/tasks/inside-job.html?mode=standard).** This engages the same computations as Double Agent, but further requires collaboration, more memory, and potentially reveals a player’s theory-of-mind depth.
+- **Extending this to a multi-player game: [The Molecule](https://adithyanarayan101.github.io/agentlemole/tasks/the-molecule.html?mode=standard).** This engages the same computations as the 2-player version, but further requires collaboration, more memory, and potentially reveals a player’s theory-of-mind depth.
 - **Play more human-vs-human games:** here, the data is from me playing a bot with a fixed strategy that I designed on a game that I designed, which is…not ideal. I also played my wonderful partner, and that was quite fun! Studying many human vs human games would let us see how people adapt to each other’s strategies, and what makes some people better than others at deception and deduction.
 - **Improve the model:** right now, the model makes certain assumptions (like what the other player’s accuse/reveal threshold is, what their typical sabotage rate is, etc.). Iterating on both the game design and the model to better capture actual human players’ beliefs and policies is important.
-- **Improve game design:** Make it more engaging and more informative of human social cognition, while also keeping it simple enough to quickly learn.
+- **Improve game design:** Make it more engaging and more informative of human social cognition, while also keeping it simple enough to quickly learn (maybe one day simple enough for animals to play!)
+- **Study artificial agents:** Studying RL agents or LLMs playing this game to get at how these computations might be implemented.
 
 *Disclaimer: I’m a novice when it comes to studying social cognition, so I might be reinventing the wheel or missing obvious confounds here. If you have any feedback or thoughts, please reach out! I find the general approach of studying [complex behavior using games](https://www.nature.com/articles/s41562-024-01878-9) fascinating (inspired by other great studies, like [this one on multi-step planning](https://www.nature.com/articles/s41586-023-06124-2) and [this one on navigation](https://www.nature.com/articles/s41586-022-04486-7)), and I especially like the challenge of designing a game that’s complex enough to capture real behavior, yet simple enough to study thoroughly.
